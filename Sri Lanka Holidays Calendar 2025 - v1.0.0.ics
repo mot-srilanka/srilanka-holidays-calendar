@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sri Lanka Holidays Calendar 2025
 X-WR-TIMEZONE:Asia/Colombo
-X-WR-CALDESC:Sri Lanka Holidays Calendar 2025 (Buddhist Era 2568-2569)\n\nSource: http://documents.gov.lk/files/cdr/2025/2025_E.pdf
-
+X-WR-CALDESC:Sri Lanka Holidays Calendar 2025 (Buddhist Era 2568-2569)\n\nS
+ ource: https://documents.gov.lk/api/content-file-proxy?file=/desk-calendar
+ -content/2025_E_1784568382.pdf
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250113
 DTEND;VALUE=DATE:20250114
 DTSTAMP:20241203T084727Z
 UID:20250113T120000Z-1234567890abcdef1234567890abcdef@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -33,17 +34,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
- 
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250114
 DTEND;VALUE=DATE:20250115
 DTSTAMP:20241203T084727Z
 UID:20250114T120000Z-1234567890abcdef1234567890abcded@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\nPub
- lic Holidays are also applicable to the Postal\, Customs and Meteorological
-  Departments. Changes in Public Holidays will be announced by Notification 
- in the Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\
+ nPublic Holidays are also applicable to the Postal\, Customs and Meteorolo
+ gical Departments. Changes in Public Holidays will be announced by Notific
+ ation in the Government Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -59,17 +59,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250204
 DTEND;VALUE=DATE:20250205
 DTSTAMP:20241203T084727Z
 UID:20250204T120000Z-1234567890abcdef1234567890abcde3@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\nPub
- lic Holidays are also applicable to the Postal\, Customs and Meteorological
-  Departments. Changes in Public Holidays will be announced by Notification 
- in the Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\
+ nPublic Holidays are also applicable to the Postal\, Customs and Meteorolo
+ gical Departments. Changes in Public Holidays will be announced by Notific
+ ation in the Government Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -85,18 +84,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250212
 DTEND;VALUE=DATE:20250213
 DTSTAMP:20241203T084727Z
 UID:20250212T120000Z-1234567890abcdef1234567890abcde3@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -112,21 +110,20 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250226
 DTEND;VALUE=DATE:20250227
 DTSTAMP:20241203T084727Z
 UID:1u1hm0r625si3bl6rkr4qlumke@google.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:Maha Shivarathri Day *†
+SUMMARY:Maha Sivarathri Day *†
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:AUTOMATIC
 BEGIN:VALARM
@@ -138,18 +135,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 DTSTAMP:20241203T084727Z
 UID:20250313T120000Z-1234567890abcdef1234567890abcde3@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -165,17 +161,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250331
 DTEND;VALUE=DATE:20250401
 DTSTAMP:20241203T084727Z
 UID:20250331T120000Z-1234567890abcdef1234567890abcde3@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -191,18 +186,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250413
 DTSTAMP:20241203T084727Z
 UID:20250412T120000Z-1234567890abcdef1234567890abcd12@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -218,17 +212,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250413
 DTEND;VALUE=DATE:20250414
 DTSTAMP:20241203T084727Z
 UID:20250413T120000Z-1234567890abcdef1234567890abc7f1@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\nPub
- lic Holidays are also applicable to the Postal\, Customs and Meteorological
-  Departments. Changes in Public Holidays will be announced by Notification 
- in the Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\
+ nPublic Holidays are also applicable to the Postal\, Customs and Meteorolo
+ gical Departments. Changes in Public Holidays will be announced by Notific
+ ation in the Government Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -244,17 +237,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250414
-DTEND;VALUE=DATE:20250415 
+DTEND;VALUE=DATE:20250415
 DTSTAMP:20241203T084727Z
 UID:20250414T120000Z-1234567890abcdef1234567890abcf65@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\nPub
- lic Holidays are also applicable to the Postal\, Customs and Meteorological
-  Departments. Changes in Public Holidays will be announced by Notification 
- in the Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\
+ nPublic Holidays are also applicable to the Postal\, Customs and Meteorolo
+ gical Departments. Changes in Public Holidays will be announced by Notific
+ ation in the Government Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -270,7 +262,6 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250415
 DTEND;VALUE=DATE:20250416
@@ -292,17 +283,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250418
 DTEND;VALUE=DATE:20250419
 DTSTAMP:20241203T084727Z
 UID:20250418T120000Z-1234567890abcdef1234567890abc3b6@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -318,21 +308,20 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250501
 DTEND;VALUE=DATE:20250502
 DTSTAMP:20241203T084727Z
 UID:20250501T120000Z-1234567890abcdef1234567890abbd72@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n \n\nPu
- blic Holidays are also applicable to the Postal\, Customs and Meteorologica
- l Departments. Changes in Public Holidays will be announced by Notification
-  in the Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n \n
+ \nPublic Holidays are also applicable to the Postal\, Customs and Meteorol
+ ogical Departments. Changes in Public Holidays will be announced by Notifi
+ cation in the Government Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:May Day *†‡
+SUMMARY:May Day (International Workers’ Day) *†‡
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:AUTOMATIC
 BEGIN:VALARM
@@ -344,18 +333,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250512
 DTEND;VALUE=DATE:20250513
 DTSTAMP:20241203T084727Z
 UID:20250512T120000Z-1234567890abcdef1234567890ab3d0b@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -371,18 +359,18 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250513
 DTEND;VALUE=DATE:20250514
 DTSTAMP:20241203T084727Z
 UID:20250513T120000Z-1234567890abcdef1234567890ab6d1f@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\nPub
- lic Holidays are also applicable to the Postal\, Customs and Meteorological
-  Departments. Changes in Public Holidays will be announced by Notification 
- in the Government Gazette.\n\nFull Moon Poya Holidays approved by the Poya 
- Committee. These days are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\
+ nPublic Holidays are also applicable to the Postal\, Customs and Meteorolo
+ gical Departments. Changes in Public Holidays will be announced by Notific
+ ation in the Government Gazette.\n\nFull Moon Poya Holidays approved by th
+ e Poya Committee. These days are common Holidays applicable to all employe
+ es.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -398,17 +386,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250607
 DTEND;VALUE=DATE:20250608
 DTSTAMP:20241203T084727Z
 UID:20250607T120000Z-1234567890abcdef1234567890ab27ec@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic Hol
- idays are also applicable to the Postal\, Customs and Meteorological Depart
- ments. Changes in Public Holidays will be announced by Notification in the 
- Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic Holidays are also
+  applicable to the Postal\, Customs and Meteorological Departments. Change
+ s in Public Holidays will be announced by Notification in the Government G
+ azette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -424,18 +411,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250610
 DTEND;VALUE=DATE:20250611
 DTSTAMP:20241203T084727Z
 UID:20250610T120000Z-1234567890abcdef1234567890ab907f@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic Holidays are also ap
- plicable to the Postal\, Customs and Meteorological Departments. Changes in
-  Public Holidays will be announced by Notification in the Government Gazett
- e.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days ar
- e common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic Holidays are also
+  applicable to the Postal\, Customs and Meteorological Departments. Change
+ s in Public Holidays will be announced by Notification in the Government G
+ azette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These d
+ ays are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -451,18 +437,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250710
 DTEND;VALUE=DATE:20250711
 DTSTAMP:20241203T084727Z
 UID:7lh1un914qnsfbndk5nciu5ekv@google.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic Holidays are also ap
- plicable to the Postal\, Customs and Meteorological Departments. Changes in
-  Public Holidays will be announced by Notification in the Government Gazett
- e.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days ar
- e common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic Holidays are also
+  applicable to the Postal\, Customs and Meteorological Departments. Change
+ s in Public Holidays will be announced by Notification in the Government G
+ azette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These d
+ ays are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -478,18 +463,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250808
 DTEND;VALUE=DATE:20250809
 DTSTAMP:20241203T084727Z
 UID:20250808T120000Z-1234567890abcdef1234567890abcff3@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -505,17 +489,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250905
 DTEND;VALUE=DATE:20250906
 DTSTAMP:20241203T084727Z
 UID:20250905T120000Z-1234567890abcdef1234567890ab6874@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n \n\nPu
- blic Holidays are also applicable to the Postal\, Customs and Meteorologica
- l Departments. Changes in Public Holidays will be announced by Notification
-  in the Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n \n
+ \nPublic Holidays are also applicable to the Postal\, Customs and Meteorol
+ ogical Departments. Changes in Public Holidays will be announced by Notifi
+ cation in the Government Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -531,18 +514,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20250907
 DTEND;VALUE=DATE:20250908
 DTSTAMP:20241203T084727Z
 UID:20250907T120000Z-1234567890abcdef1234567890ab33ca@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -558,18 +540,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20251006
 DTEND;VALUE=DATE:20251007
 DTSTAMP:20241203T084727Z
 UID:20251006T120000Z-1234567890abcdef1234567890ab2f5f@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -585,17 +566,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20251020
 DTEND;VALUE=DATE:20251021
 DTSTAMP:20241203T084727Z
 UID:20251020T120000Z-1234567890abcdef1234567890ab551e@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -611,18 +591,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20251105
 DTEND;VALUE=DATE:20251106
 DTSTAMP:20241203T084727Z
 UID:20251105T120000Z-1234567890abcdef1234567890ab1e2a@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -638,18 +617,17 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
 DTSTAMP:20241203T084727Z
 UID:20251204T120000Z-1234567890abcdef1234567890ab0da7@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are also 
- applicable to the Postal\, Customs and Meteorological Departments. Changes 
- in Public Holidays will be announced by Notification in the Government Gaze
- tte.\n\nFull Moon Poya Holidays approved by the Poya Committee. These days 
- are common Holidays applicable to all employees.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\n\nPublic Holidays are als
+ o applicable to the Postal\, Customs and Meteorological Departments. Chang
+ es in Public Holidays will be announced by Notification in the Government
+  Gazette.\n\nFull Moon Poya Holidays approved by the Poya Committee. These
+  days are common Holidays applicable to all employees.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -665,17 +643,16 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20251225
 DTEND;VALUE=DATE:20251226
 DTSTAMP:20241203T084727Z
 UID:20251225T120000Z-1234567890abcdef1234567890abfc41@slcalendar.com
 CREATED:20241203T084727Z
-DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\nPub
- lic Holidays are also applicable to the Postal\, Customs and Meteorological
-  Departments. Changes in Public Holidays will be announced by Notification 
- in the Government Gazette.
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\n\
+ nPublic Holidays are also applicable to the Postal\, Customs and Meteorolo
+ gical Departments. Changes in Public Holidays will be announced by Notific
+ ation in the Government Gazette.
 LAST-MODIFIED:20241203T084727Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -691,5 +668,4 @@ X-APPLE-DEFAULT-ALARM:TRUE
 ATTACH;VALUE=URI:Chord
 END:VALARM
 END:VEVENT
-
 END:VCALENDAR
