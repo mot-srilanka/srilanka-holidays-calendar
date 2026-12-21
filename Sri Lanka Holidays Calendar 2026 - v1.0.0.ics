@@ -1,0 +1,467 @@
+BEGIN:VCALENDAR
+PRODID:-//mot-srilanka//Sri Lanka Holidays Calendar//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sri Lanka Holidays Calendar 2026
+X-WR-TIMEZONE:Asia/Colombo
+X-WR-CALDESC:Sri Lanka Holidays Calendar 2026 (Buddhist Era 2569–2570)\n\
+ nSource: https://documents.gov.lk/api/content-file-proxy?file=/desk-calend
+ ar-content/2026_E_1784568382.pdf\n\nAll Saturdays and Sundays are bank hol
+ idays.
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+DTSTAMP:20261208T053203Z
+UID:47108fa1-292e-5435-986a-83350e1d4da3
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Duruthu Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Duruthu Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+DTSTAMP:20261208T053203Z
+UID:c7cf47e4-d266-55a4-9d7a-a36ec688398b
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Tamil Thai Pongal Day *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Tamil Thai Pongal Day *†‡
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+DTSTAMP:20261208T053203Z
+UID:fde2c6c7-3cbd-5335-9d9b-9eec488e4fd0
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Nawam Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Nawam Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+DTSTAMP:20261208T053203Z
+UID:b2e4d133-b88d-5138-9b3a-444b9b4079ca
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Independence Day *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Independence Day *†‡
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+DTSTAMP:20261208T053203Z
+UID:3986067c-293a-5b35-a576-acc8a765bf61
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Maha Sivarathri Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Maha Sivarathri Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+DTSTAMP:20261208T053203Z
+UID:a70812fb-8dcd-525b-8d59-15a0431997f8
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Medin Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Medin Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+DTSTAMP:20261208T053203Z
+UID:41edea99-4ed0-58fc-9ffc-a69bf73579bc
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Id-Ul-Fitr (Ramazan Festival Day) *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Id-Ul-Fitr (Ramazan Festival Day) *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+DTSTAMP:20261208T053203Z
+UID:8f46746d-ee20-57d5-b0af-f3a38d7cdf72
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Bak Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Bak Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+DTSTAMP:20261208T053203Z
+UID:6b2d3f0c-e851-5499-8e10-00900494eb4d
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Good Friday *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Good Friday *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+DTSTAMP:20261208T053203Z
+UID:d616f3ce-bd1f-53c4-927c-b3841f1b382c
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Day Prior to Sinhala and Tamil New Year Day *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Day Prior to Sinhala and Tamil New Year Day *†‡
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+DTSTAMP:20261208T053203Z
+UID:abc5a7b1-28ab-5f7c-92bd-5a41137b4fd8
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Sinhala and Tamil New Year Day *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Sinhala and Tamil New Year Day *†‡
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+DTSTAMP:20261208T053203Z
+UID:5fc13b62-74e1-5b68-afde-5f61a6cc2575
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Vesak Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Vesak Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+DTSTAMP:20261208T053203Z
+UID:a839f3e1-75b3-51d6-a783-640c9c5e6e66
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:May Day (International Workers’ Day) *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:May Day (International Workers’ Day) *†‡
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+DTSTAMP:20261208T053203Z
+UID:8afb729f-b66f-5878-b05d-101e2486aec2
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Day Following Vesak Full Moon Poya Day *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Day Following Vesak Full Moon Poya Day *†‡
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+DTSTAMP:20261208T053203Z
+UID:9bc65b8b-4004-5269-903c-3eaca9ff917c
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Id-Ul-Alha (Hadji Festival Day) *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Id-Ul-Alha (Hadji Festival Day) *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+DTSTAMP:20261208T053203Z
+UID:ae14f8b9-bd56-54b6-b623-cfefe6ef8ee1
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Adhi Poson Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Adhi Poson Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+DTSTAMP:20261208T053203Z
+UID:7e6876f8-b8ae-560e-a175-1c0e6cb3f858
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Poson Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Poson Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+DTSTAMP:20261208T053203Z
+UID:3ee281ad-bf77-524a-b6a6-173791fd3589
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Esala Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Esala Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+DTSTAMP:20261208T053203Z
+UID:58dbf12b-b5dd-57a8-be4d-3d3e803ae763
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Milad-Un-Nabi (Holy Prophet’s Birthday) *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Milad-Un-Nabi (Holy Prophet’s Birthday) *†‡
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+DTSTAMP:20261208T053203Z
+UID:016f94c5-0474-532d-8403-004a2ff01fde
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Nikini Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Nikini Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+DTSTAMP:20261208T053203Z
+UID:fd4ff0ba-d725-5eb5-91b3-7458df5b06bb
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Binara Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Binara Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261208T053203Z
+UID:7cebb98c-53af-538d-ad09-cf9bf7534e0f
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Vap Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Vap Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20261208T053203Z
+UID:084114fe-7169-5f12-82e1-3a6f37b4f3d6
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Deepavali Festival Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deepavali Festival Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+DTSTAMP:20261208T053203Z
+UID:915a3b1c-98ed-5d9f-b4ad-382f50656e2f
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Il Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Il Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+DTSTAMP:20261208T053203Z
+UID:4e106f4c-ee3b-5d31-800f-0b461261502d
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n\nPublic holidays also appl
+ y to the Postal\, Customs and Meteorological Departments. Changes are anno
+ unced in the Government Gazette.\n\nFull Moon Poya holidays are approved b
+ y the Poya Committee and apply to all employees.
+STATUS:CONFIRMED
+SUMMARY:Unduvap Full Moon Poya Day *†
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Unduvap Full Moon Poya Day *†
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261208T053203Z
+UID:aa62b00e-caf0-5cc0-9d8a-4e18652f9432
+DESCRIPTION:* Public Holiday\n† Bank Holiday\n‡ Mercantile Holiday\n\nP
+ ublic holidays also apply to the Postal\, Customs and Meteorological Depar
+ tments. Changes are announced in the Government Gazette.
+STATUS:CONFIRMED
+SUMMARY:Christmas Day *†‡
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Christmas Day *†‡
+END:VALARM
+END:VEVENT
+END:VCALENDAR
